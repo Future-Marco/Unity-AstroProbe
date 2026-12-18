@@ -32,5 +32,5 @@ The project has no CLI build scripts, test assemblies, or linters. Work is done 
 
 ## Repository notes
 
-- The working branch is `master`, and PRs target `main`.
+- The default branch is `main`, hosted at `https://github.com/Future-Marco/Unity-AstroProbe` (private).
 - `.gitignore` is the standard Unity one: `Library/`, `Temp/`, `Logs/`, `UserSettings/`, `Build(s)/` and the generated `.csproj`/`.sln(x)` files are not versioned.
